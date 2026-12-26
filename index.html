@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghayrie Habsy Alghifary | Power System Protection</title>
+<meta name="description" content="Portfolio of Ghayrie Habsy Alghifary, Electrical Engineering student at Universitas Pendidikan Indonesia focused on power system protection, disturbance records and AIoT devices.">
+<meta name="theme-color" content="#070C17">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ghayrie Habsy Alghifary | Power System Protection">
+<meta property="og:description" content="Electrical Engineering student focused on power system protection, disturbance records and AIoT devices.">
+<meta property="og:url" content="https://ghayriehabsy.github.io/">
+<meta property="og:image" content="https://ghayriehabsy.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ghayrie Habsy Alghifary next to the name in large letters">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ghayriehabsy.github.io/">
+<link rel="icon" href="ikon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/gaya.css">
+<script>
+(function(){var s=null;try{if(/[?&]motion=on/.test(location.search))localStorage.setItem('gerak','on');s=localStorage.getItem('gerak')}catch(e){}
+var diam=s?s==='off':matchMedia('(prefers-reduced-motion: reduce)').matches;var c=diam?'js jeda':'js',m=1;try{m=!sessionStorage.getItem('dimuat');sessionStorage.setItem('dimuat','1')}catch(e){}document.documentElement.className=c+(!diam&&m?' memuat':'')})()
+</script>
+</head>
+<body>
+<a class="lewati" href="#about">Skip to content</a>
+
+<div class="muat" aria-hidden="true"><p><b id="muat">0</b>%</p><i></i></div>
+<canvas class="latar" aria-hidden="true"></canvas>
+
+<header class="bar">
+  <a class="bar__nama" href="#top">Ghayrie Habsy</a>
+  <button class="bar__menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" class="bar__nav" aria-label="Main">
+    <i class="bar__sorot" aria-hidden="true"></i>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#leadership">Leadership</a>
+    <a href="#recognition">Recognition</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+    <a class="bar__cv" href="CV-Ghayrie-Habsy-Alghifary.pdf" download>Download CV</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="panggung" id="panggung" aria-label="Introduction">
+    <img class="panggung__latar" data-hias src="img/hero-latar.webp" width="1240" height="1401" alt="">
+    <img class="panggung__orang" src="img/hero-orang.webp" width="1500" height="1695" alt="Ghayrie in a black student association uniform, arms crossed" fetchpriority="high">
+    <div class="panggung__isi">
+      <h1 class="nama" aria-label="Ghayrie Habsy Alghifary"><span aria-hidden="true">Ghayrie</span><span aria-hidden="true">Habsy</span><span aria-hidden="true">Alghifary</span></h1>
+      <div class="panggung__teks">
+        <p>Electrical engineering student in Bandung, focused on <strong>power system protection</strong>: relay settings, disturbance records and short-circuit studies. I also build AIoT devices.</p>
+        <p class="aksi">
+          <a class="tombol tombol--utama" href="#projects">View projects</a>
+          <a class="tombol" href="#contact">Contact me</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="sld">
+  <div class="jalur" aria-hidden="true"><span class="jalur__hidup"></span></div>
+
+  <section class="gelombang" aria-label="Fault simulation">
+    <div class="gelombang__info">
+      <p class="gelombang__status" id="status">Normal load current</p>
+      <p class="gelombang__ket">Simulated three-phase current. Trigger a ground fault and watch the breaker clear it.</p>
+      <p class="gelombang__tombol">
+        <button class="tombol" type="button" id="gangguan">Simulate a fault</button>
+        <button class="tautan" type="button" id="jeda" aria-pressed="false">Pause motion</button>
+      </p>
+    </div>
+    <div class="gelombang__layar"><canvas id="gelombang" role="img" aria-label="Waveform of simulated current in phases R, S and T"></canvas></div>
+  </section>
+
+  <div class="pita" aria-hidden="true"><div class="pita__isi"><span>ETAP</span><span>DIgSILENT PowerFactory</span><span>Easergy Pro</span><span>MATLAB</span><span>SCADA</span><span>Ignition</span><span>Node-RED</span><span>HOMER</span><span>KiCad</span><span>Python</span><span>C++</span><span>YOLO</span><span>TinyML</span><span>ESP32</span><span>Jetson Orin Nano</span><span>MQTT</span></div></div>
+
+  <section class="bagian" id="about">
+    <h2><span class="pmt" aria-hidden="true"></span>About</h2>
+    <div class="tentang">
+      <figure class="tentang__foto rv">
+        <div class="lensa" style="--lx:62;--ly:30">
+          <img src="img/potret.webp" width="1364" height="1706" loading="lazy" alt="Ghayrie in a white PLN helmet, smiling with arms crossed, in front of the equipment of a 150 kV substation">
+          <img class="lensa__termal" data-hias src="img/potret-termal.webp" width="910" height="1138" loading="lazy" alt="">
+        </div>
+        <figcaption>Point at the photo for a thermal-camera look (color effect)</figcaption>
+      </figure>
+      <div class="tentang__isi rv">
+        <p class="besar">I'm a final-year Electrical Engineering student at Universitas Pendidikan Indonesia, concentrating on electrical power.</p>
+        <p>I have worked on protection at PT PLN (Persero) UP2D Jawa Barat and at PT Auto Powerindo Utama, where I now support digital fault recorder and power quality assignments. My thesis uses a 1D-CNN to classify faults from recorder data.</p>
+        <p>Outside protection, I turn research ideas into working hardware at CETARS UPI and lead the NIRWANA-AI team under a national PKM-KC 2026 grant.</p>
+        <dl class="data">
+          <div><dt>Degree</dt><dd>Bachelor of Engineering, Electrical Engineering (Electrical Power), 2023 to 2027</dd></div>
+          <div><dt>Scholarship</dt><dd>BSI Scholarship Inspirasi 2024</dd></div>
+          <div><dt>Languages</dt><dd>Indonesian (native), English (limited working proficiency)</dd></div>
+          <div><dt>Location</dt><dd>Bandung, West Java, Indonesia</dd></div>
+        </dl>
+      </div>
+      <div class="tali rv" id="tali">
+        <svg class="tali__pita" aria-hidden="true"><path/><path/></svg>
+        <div class="tali__kartu">
+          <i class="tali__klip" aria-hidden="true"></i>
+          <img src="img/kartu-id.webp" width="640" height="640" loading="lazy" draggable="false" alt="Ghayrie in a dark suit with a blue and white medal ribbon">
+          <p class="tali__nama">Ghayrie Habsy Alghifary</p>
+          <p class="tali__ket">Electrical Engineering<br>Universitas Pendidikan Indonesia</p>
+        </div>
+      </div>
+    </div>
+    <ul class="angka">
+      <li class="rv"><span class="angka__n" data-n="3.84">3.84</span><span>GPA, out of 4.00</span></li>
+      <li class="rv"><span class="angka__n">#1</span><span>in Indonesia, IEEEXtreme 19.0</span></li>
+      <li class="rv"><span class="angka__n" data-n="4">4</span><span>papers as co-author or presenter</span></li>
+      <li class="rv"><span class="angka__n" data-n="3">3</span><span>registered copyrights</span></li>
+    </ul>
+  </section>
+
+  <section class="bagian" id="experience">
+    <h2><span class="pmt" aria-hidden="true"></span>Experience</h2>
+    <div class="kerja">
+      <article class="kerja__baris rv">
+        <p class="kerja__waktu">Oct 2026 to present</p>
+        <div><h3>Engineering Support</h3><p class="org">PT Auto Powerindo Utama</p></div>
+        <ul>
+          <li>Support digital fault recorder (DFR) and power quality (PQ) assignments for a geothermal power plant.</li>
+          <li>Help review disturbance records and power quality data, and prepare the engineering reports.</li>
+        </ul>
+      </article>
+      <article class="kerja__baris kerja__baris--foto rv">
+        <p class="kerja__waktu">Jun to Aug 2026</p>
+        <div><h3>Protection and Metering Intern</h3><p class="org">PT PLN (Persero) UP2D Jawa Barat</p>
+          <figure class="foto"><img src="img/kubikel.webp" width="675" height="506" loading="lazy" alt="20 kV switchgear cubicle with a protection relay on its door"><figcaption>20 kV switchgear cubicle with protection relay</figcaption></figure></div>
+        <ul>
+          <li>Helped replace protection relays, re-set relays and update firmware at four substations.</li>
+          <li>Calculated and set OCR, GFR, directional and thermal-overload relays in Easergy Pro/P3.</li>
+          <li>Monitored the 20 kV network through SCADA and cleaned up CT-ratio and TMS records.</li>
+          <li>Found a sympathetic-tripping risk on parallel 20 kV feeders and proposed directional protection.</li>
+        </ul>
+      </article>
+      <article class="kerja__baris rv">
+        <p class="kerja__waktu">Mar 2025 to present</p>
+        <div><h3>Research Assistant, part-time</h3><p class="org">CETARS, Universitas Pendidikan Indonesia</p></div>
+        <ul>
+          <li>Turn research ideas into working hardware and software for teaching labs.</li>
+          <li>Built the AIoT smart energy meter, the calibration trainer and the PCB defect detector shown below.</li>
+          <li>Presented at ICGEET 2025 and co-authored a paper at ISMEE 2025.</li>
+        </ul>
+      </article>
+      <article class="kerja__baris rv">
+        <p class="kerja__waktu">Jul to Aug 2025</p>
+        <div><h3>Power System Engineering Intern</h3><p class="org">PT Auto Powerindo Utama</p></div>
+        <ul>
+          <li>Studied the Java-Madura-Bali transmission system in ETAP and DIgSILENT, focusing on fault identification and stability.</li>
+          <li>Reviewed protection and stability at geothermal and coal-fired plants to evaluate relay coordination.</li>
+          <li>Supported a fault evaluation model based on load-flow and short-circuit analysis.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <figure class="lebar foto">
+    <div class="lebar__bingkai"><img src="img/gardu.webp" width="1800" height="760" loading="lazy" alt="Electrical Engineering students in white helmets standing in a 150 kV switchyard"></div>
+    <figcaption>Class visit to a PLN 150 kV substation with UPI Electrical Engineering</figcaption>
+  </figure>
+
+  <section class="bagian" id="projects">
+    <h2><span class="pmt" aria-hidden="true"></span>Projects</h2>
+
+    <article class="utama rv">
+      <div class="utama__visual utama__visual--kanvas">
+        <canvas id="skripsi" role="img" aria-label="Illustration of a window sliding over a three-phase recording and labelling it as normal, ground fault on phase S, then breaker open"></canvas>
+        <p class="catatan">Illustration, not plant data</p>
+      </div>
+      <div class="utama__isi">
+        <h3>Power system fault classification with 1D-CNN</h3>
+        <p class="org">Undergraduate thesis, Nov 2026 to present</p>
+        <p>Classifies fault events and faulted phases in digital fault recorder data from a geothermal power plant.</p>
+        <p>KernelSHAP explains each decision, so an engineer can see which part of the recording the model relied on.</p>
+        <p class="alat">Python, 1D-CNN, KernelSHAP, DFR records</p>
+      </div>
+    </article>
+
+    <article class="utama utama--balik rv">
+      <div class="utama__visual">
+        <figure class="foto"><img src="img/nirwana.webp" width="1200" height="750" loading="lazy" alt="Exploded view of the NIRWANA-AI processing unit showing its case, touchscreen, circuit board and battery"></figure>
+        <div class="dua">
+          <figure class="foto"><img src="img/nirwana-alat.webp" width="640" height="480" loading="lazy" alt="Assembled NIRWANA-AI unit with a small touchscreen and flat cable"></figure>
+          <figure class="foto"><img src="img/nirwana-patch.webp" width="634" height="476" loading="lazy" alt="NIRWANA-AI sensor patch"></figure>
+        </div>
+      </div>
+      <div class="utama__isi">
+        <h3>NIRWANA-AI smart NIRS patch</h3>
+        <p class="org">Team leader, Dec 2025 to present</p>
+        <p>A wearable patch that monitors relative tissue oxygenation with short-distance near-infrared spectroscopy, funded by the national PKM-KC 2026 grant.</p>
+        <ul>
+          <li>Dual-core ESP32-S3: one core acquires the NIRS signal, the other runs the touchscreen, sensors and Wi-Fi/MQTT telemetry.</li>
+          <li>TinyML classifier that sorts motion artifacts into three classes.</li>
+          <li>Reviewed by a pediatrician from FK UPI in September 2026.</li>
+        </ul>
+        <ul class="hasil" aria-label="Classifier results"><li><b>93.48%</b>accuracy</li><li><b>~1 ms</b>inference</li><li><b>1.4 KB</b>RAM</li></ul>
+        <p class="alat">ESP32-S3, Edge Impulse, Node-RED, MQTT</p>
+      </div>
+    </article>
+
+    <div class="kartu2">
+      <article class="kartu rv">
+        <figure class="foto"><img src="img/trainer.webp" width="1200" height="750" loading="lazy" alt="Calibration trainer in an open aluminium case with a screen in the lid and rows of sensors"></figure>
+        <h3>Smart AIoT Calibration Trainer</h3>
+        <p class="org">CETARS UPI, Mar 2026 to present</p>
+        <p>Teaches students to calibrate 16 types of sensors themselves, with an AI mentor that guides them instead of handing out answers. Runs a six-part web platform on the device.</p>
+        <p class="alat">Jetson Orin Nano, Arduino Mega, Python, machine learning</p>
+      </article>
+      <article class="kartu rv">
+        <figure class="foto pindai"><img src="img/pcb.webp" width="1200" height="750" loading="lazy" alt="Circuit board before and after detection, with defects marked by yellow boxes"></figure>
+        <h3>PCB Defect Detection</h3>
+        <p class="org">CETARS UPI, 2025</p>
+        <p>YOLOv8x detector for six surface defects, trained on 1,871 augmented images. Reached mAP@50 0.962, precision 0.953 and recall 0.945, with a PyQt5 interface for operators.</p>
+        <p class="alat">YOLOv8, PyQt5, Python, computer vision</p>
+      </article>
+      <article class="kartu rv">
+        <figure class="foto"><img src="img/meter.webp" width="1200" height="750" loading="lazy" alt="Open wooden case of the smart energy meter showing its wiring, relay, contactor and LCD"></figure>
+        <h3>AIoT Smart Energy Meter</h3>
+        <p class="org">CETARS UPI, Mar to Oct 2025</p>
+        <p>Meter hardware and a web dashboard that shows voltage, current, power, energy and power factor in real time, built for a teaching laboratory.</p>
+        <p class="alat">ESP32, Coral Edge TPU, web dashboard</p>
+      </article>
+      <article class="kartu rv">
+        <figure class="foto"><img src="img/hidrokarbon.webp" width="1200" height="750" loading="lazy" alt="Concept diagram: existing CCTV sees a leak, software locates it, reports it and sounds an alarm"></figure>
+        <h3>Early Hydrocarbon Leak Detection</h3>
+        <p class="org">Team leader, Pertamina Eco-Innovation Competition 2026</p>
+        <p>Led a team of five on a proposal that reuses existing CCTV with computer vision to spot hydrocarbon leaks early at a fuel terminal. Concept image is AI-generated.</p>
+        <p class="alat">Computer vision, CCTV analytics, proposal</p>
+      </article>
+    </div>
+
+    <h3 class="subjudul">More projects</h3>
+    <div class="kartu4">
+      <article class="mini rv"><figure class="foto"><img src="img/bldc.webp" width="640" height="480" loading="lazy" alt="BLDC controller board wired to a small motor"></figure><h4>Sensorless BLDC Motor Controller</h4><p>12 V three-phase controller on a custom two-layer PCB. ESP32 firmware commutates from back-EMF, with overcurrent and overvoltage protection. Team of five.</p></article>
+      <article class="mini rv"><figure class="foto"><img src="img/scada.webp" width="640" height="480" loading="lazy" alt="SCADA network diagram with one server and four PLC areas"></figure><h4>SCADA for a Four-Area Water Treatment Plant</h4><p>Design with 95 I/O signals, four ControlLogix 5580 PLCs and an Ignition 8.3 server, covering network, interlocks, HMI and alarms. Team of two.</p></article>
+      <article class="mini rv"><figure class="foto"><img src="img/tv.webp" width="578" height="434" loading="lazy" alt="Mosque television showing the restored camera feed"></figure><h4>Live Camera Feed at Al-Furqon Mosque</h4><p>Repaired the splitter installation and coaxial cabling with the CETARS team. All nine screens show the Friday prayer feed again.</p></article>
+      <article class="mini rv"><figure class="foto"><img src="img/asknet.webp" width="608" height="456" loading="lazy" alt="ASK-NET prototype with an Arduino board and a BME680 sensor"></figure><h4>ASK-NET Environmental Telemetry</h4><p>Low-cost 433 MHz telemetry for areas without cellular coverage. Stable up to 80 m line of sight and 8 m through concrete walls.</p></article>
+      <article class="mini rv"><figure class="foto"><img src="img/instalasi.webp" width="640" height="480" loading="lazy" alt="Electrical installation drawing of one building floor"></figure><h4>Electrical Installation and Lighting Design</h4><p>Lighting calculations and installation drawings for one floor of the Center of Excellence building, FPTI UPI.</p></article>
+      <article class="mini rv"><figure class="foto"><img src="img/perovskite.webp" width="640" height="480" loading="lazy" alt="SCAPS-1D window showing the simulated solar cell layers"></figure><h4>Perovskite Solar Cell Optimization</h4><p>SCAPS-1D study of the absorber layer. Simulated efficiency improved from 26.22% to 28.50%. Team of three.</p></article>
+      <article class="mini rv"><figure class="foto"><img src="img/protroom.webp" width="608" height="456" loading="lazy" alt="ESP32 minimum system board with a small display"></figure><h4>Smart Protection Room</h4><p>ESP32 minimum system that monitors a room with three sensors and drives three outputs, with no internet connection needed. Team of three.</p></article>
+      <article class="mini rv"><figure class="foto"><img src="img/smartroom.webp" width="560" height="420" loading="lazy" alt="Smart room board with two microcontrollers and an LCD"></figure><h4>Smart Room Automation</h4><p>Arduino Nano handles access control, ESP32 handles power sensing and telemetry. RFID authorization physically switches the main supply. Team of three.</p></article>
+    </div>
+  </section>
+
+  <section class="bagian" id="leadership">
+    <h2><span class="pmt" aria-hidden="true"></span>Leadership</h2>
+    <div class="kartu2">
+      <article class="kartu rv">
+        <figure class="foto"><img src="img/ieee.webp" width="1200" height="750" loading="lazy" alt="IEEE UPI Student Branch members holding the Student Congress banner"></figure>
+        <h3>IEEE UPI Student Branch</h3>
+        <h4>Research and Development Manager</h4>
+        <p class="org">Aug 2025 to Jun 2026</p>
+        <ul>
+          <li>Led the IEEEXtreme 19.0 delegation. My own team, TRIOSTRONG, finished first in Indonesia.</li>
+          <li>Guided a team into the Top 25 of IFLC 2026.</li>
+          <li>Drove IEEE Tech4Good proposals on clean water and solar drying with faculty partners.</li>
+          <li>Set the department research roadmap, ran recruitment interviews and mentored students into research roles.</li>
+          <li>Joined the May 2026 visit to the BRIN research center in Bandung.</li>
+        </ul>
+        <h4>Human Resources Development Officer</h4>
+        <p class="org">Aug 2024 to Aug 2025</p>
+        <ul>
+          <li>Led the Monthly Evaluation program for five departments.</li>
+          <li>Second secretary for the branch's company visit to BRIN, and treasurer for Member Upgrading.</li>
+        </ul>
+      </article>
+      <article class="kartu rv">
+        <figure class="foto"><img src="img/hme.webp" width="1200" height="750" loading="lazy" alt="Ghayrie speaking to new members in a full hall"></figure>
+        <h3>Himpunan Mahasiswa Elektro FPTI UPI</h3>
+        <h4>Head of Education Division</h4>
+        <p class="org">Student association, Aug 2025 to Jun 2026</p>
+        <ul>
+          <li>Led 20+ members and three programs, each meeting 100% of its success parameters.</li>
+          <li>Ran tutoring (147 participants), a TOEFL simulation (125) and a career seminar (129).</li>
+          <li>Sent and coached competition teams, including a top-five finish.</li>
+          <li>Managed IDR 60.5 million in budget plans, with proposals and accountability reports.</li>
+          <li>Steering committee for the visit to Coca-Cola Europacific Partners Indonesia; also joined the visit to Cirebon Power.</li>
+        </ul>
+        <h4>Education Division Staff</h4>
+        <p class="org">Aug 2024 to Aug 2025</p>
+        <ul>
+          <li>Chaired the Competition Delegation program and MUMAIS 2024, the extraordinary assembly.</li>
+          <li>Led sponsorship for MABIK 2024, with seven sponsors in one week, and for E-SMART.</li>
+        </ul>
+      </article>
+    </div>
+
+    <h3 class="subjudul">Speaking, judging and volunteering</h3>
+    <div class="kartu3">
+      <article class="mini rv"><figure class="foto"><img src="img/pemateri.webp" width="800" height="800" loading="lazy" alt="Ghayrie explaining essay strategy to seminar participants"></figure><h4>Guest Speaker, Essay Writing Seminar</h4><p class="org">Crafting Mind Project, Aug 2026</p><p>Invited speaker at "Crafting Words, Winning Minds" with NOVO Club by ParagonCorp, on essay strategies for competitions, scholarships and internships.</p></article>
+      <article class="mini rv"><figure class="foto"><img src="img/juri.webp" width="800" height="800" loading="lazy" alt="Ghayrie with the chairperson of UKM LEPPIM UPI after the essay final"></figure><h4>Essay Competition Judge, ISRF 2026</h4><p class="org">UKM LEPPIM UPI, Sep 2026</p><p>Assessed the presentations and Q&amp;A sessions of high school finalist teams at the Indonesian Student Researcher Festival.</p></article>
+      <article class="mini rv"><figure class="foto"><img src="img/great.webp" width="800" height="800" loading="lazy" alt="Ghayrie in a batik shirt and event lanyard, arms crossed, in the GREAT Summer Program ballroom"></figure><h4>Committee Member, GREAT Summer Program 2025</h4><p class="org">Faculty of Engineering and Industrial Education UPI, Jul to Aug 2025</p><p>International program on greening vocational education, with partners including UNESCO, UNEVOC, RAVTE and IEEE.</p></article>
+    </div>
+  </section>
+
+  <section class="bagian" id="recognition">
+    <h2><span class="pmt" aria-hidden="true"></span>Recognition</h2>
+    <div class="sertif" tabindex="0" role="region" aria-label="Certificates"><div class="sertif__isi">
+        <figure class="sertif__kartu"><img src="img/sertif-ieeextreme.webp" width="566" height="400" loading="lazy" alt="Certificate: IEEEXtreme 19.0, ranked 1st in Indonesia"><figcaption>IEEEXtreme 19.0, ranked 1st in Indonesia</figcaption></figure>
+        <figure class="sertif__kartu"><img src="img/sertif-tvet.webp" width="566" height="400" loading="lazy" alt="Certificate: Co-author, 9th UPI International Conference on TVET"><figcaption>Co-author, 9th UPI International Conference on TVET</figcaption></figure>
+        <figure class="sertif__kartu"><img src="img/sertif-staf.webp" width="566" height="400" loading="lazy" alt="Certificate: Staff of the Year 2024 to 2025, HME"><figcaption>Staff of the Year 2024 to 2025, HME</figcaption></figure>
+        <figure class="sertif__kartu"><img src="img/sertif-hki-nirwana.webp" width="566" height="400" loading="lazy" alt="Certificate: Registered copyright, NIRWANA-AI User Manual"><figcaption>Registered copyright, NIRWANA-AI User Manual</figcaption></figure>
+        <figure class="sertif__kartu"><img src="img/sertif-officer.webp" width="566" height="400" loading="lazy" alt="Certificate: Officer certificate, IEEE UPI Student Branch"><figcaption>Officer certificate, IEEE UPI Student Branch</figcaption></figure>
+        <figure class="sertif__kartu"><img src="img/sertif-hki-trainer.webp" width="566" height="400" loading="lazy" alt="Certificate: Registered copyright, calibration trainer module"><figcaption>Registered copyright, calibration trainer module</figcaption></figure>
+        <figure class="sertif__kartu"><img src="img/sertif-bulan.webp" width="566" height="400" loading="lazy" alt="Certificate: Officer of the Month, May 2025"><figcaption>Officer of the Month, May 2025</figcaption></figure>
+        <figure class="sertif__kartu"><img src="img/sertif-hki-smartmeter.webp" width="566" height="400" loading="lazy" alt="Certificate: Registered copyright, Smart Energy Meter manual"><figcaption>Registered copyright, Smart Energy Meter manual</figcaption></figure>
+    </div></div>
+    <div class="tab" role="tablist" aria-label="Recognition">
+      <i class="tab__sorot" aria-hidden="true"></i>
+      <button type="button" role="tab" id="tab-a" aria-controls="panel-a" aria-selected="true">Awards</button>
+      <button type="button" role="tab" id="tab-b" aria-controls="panel-b" aria-selected="false">Publications</button>
+      <button type="button" role="tab" id="tab-c" aria-controls="panel-c" aria-selected="false">Copyrights and certification</button>
+    </div>
+    <div role="tabpanel" id="panel-a" aria-labelledby="tab-a">
+    <ul class="daftar">
+      <li class="rv"><span>2026</span><strong>PKM-KC 2026 National Research Grant</strong><p>Team leader of NIRWANA-AI. Kemdiktisaintek RI.</p></li>
+      <li class="rv"><span>2025</span><strong>1st place in Indonesia, IEEEXtreme 19.0</strong><p>24-hour global programming competition with 19,000+ participants. Team TRIOSTRONG.</p></li>
+      <li class="rv"><span>2025</span><strong>Officer of the Month, three times</strong><p>January, April and May 2025. IEEE UPI Student Branch.</p></li>
+      <li class="rv"><span>2025</span><strong>Staff of the Year</strong><p>Plus Staff of the Month for October, November and December 2024. HME FPTI UPI.</p></li>
+      <li class="rv"><span>2024</span><strong>BSI Scholarship Inspirasi</strong><p>Six-semester scholarship with leadership and character development. BSI Maslahat and Bank Syariah Indonesia.</p></li>
+    </ul>
+    </div>
+    <div role="tabpanel" id="panel-b" aria-labelledby="tab-b">
+    <ul class="daftar">
+      <li class="rv"><span>2026</span><strong>Leakage-Aware Temporal Learning Analytics for Early Risk Identification in Online Learning: Implications for Digital Technical and Vocational Education</strong><p>9th UPI International Conference on TVET. Co-author.</p></li>
+      <li class="rv"><span>2026</span><strong><a href="https://doi.org/10.52465/joiser.v4i4.114" target="_blank" rel="noopener">Unsupervised Anomaly Detection for Water Pump Fault Identification Under Extreme Class Imbalance</a></strong><p>JOISER, Vol. 4, No. 4, pp. 463 to 472. Co-author.</p></li>
+      <li class="rv"><span>2025</span><strong><a href="https://ieeexplore.ieee.org/document/11473086" target="_blank" rel="noopener">Design and Implementation of YOLOv8-Based Object Defect Detection on PCB with Graphical User Interface for Automated Optical Inspection</a></strong><p>ISMEE 2025, IEEE. Co-author.</p></li>
+      <li class="rv"><span>2025</span><strong>Design and Development of an AIoT-Based Smart Energy Meter for Educational Technical Laboratory to Support SDGs 7</strong><p>ICGEET 2025. Presenter.</p></li>
+    </ul>
+    </div>
+    <div class="berdua" role="tabpanel" id="panel-c" aria-labelledby="tab-c">
+      <div>
+        <h3 class="subjudul">Registered copyrights</h3>
+        <ul class="daftar daftar--rapat">
+          <li class="rv"><span>2026</span><strong>AIoT Remote Calibration Laboratory Trainer Module</strong><p>DJKI No. EC002026214370</p></li>
+          <li class="rv"><span>2026</span><strong>NIRWANA-AI User Manual</strong><p>DJKI No. 001501958</p></li>
+          <li class="rv"><span>2025</span><strong>AIoT Smart Energy Meter User Manual</strong><p>DJKI No. EC002025148767</p></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="subjudul">Certification</h3>
+        <ul class="daftar daftar--rapat">
+          <li class="rv"><span>2026</span><strong>Hybrid Energy System Simulation and Design Workshop</strong><p>EnergiHub Indonesia, No. 023/EH-KEO/WS/II/2026</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="bagian" id="skills">
+    <h2><span class="pmt" aria-hidden="true"></span>Skills</h2>
+    <dl class="ahli">
+      <div class="rv"><dt>Power systems</dt><dd><ul class="keping"><li>Power system protection</li><li>Relay coordination</li><li>OCR and GFR relays</li><li>Directional relays</li><li>Thermal overload relays</li><li>Load flow</li><li>Short-circuit analysis</li><li>Power distribution</li><li>Substations</li><li>Renewable energy</li></ul></dd></div>
+      <div class="rv"><dt>Engineering software</dt><dd><ul class="keping"><li>ETAP</li><li>DIgSILENT PowerFactory</li><li>Easergy Pro</li><li>MATLAB</li><li>HOMER</li><li>SCADA</li><li>Ignition</li><li>Node-RED</li><li>KiCad</li></ul></dd></div>
+      <div class="rv"><dt>Programming and AI</dt><dd><ul class="keping"><li>Python</li><li>C++</li><li>Machine learning</li><li>Computer vision</li><li>YOLO</li><li>TinyML</li><li>PyQt</li></ul></dd></div>
+      <div class="rv"><dt>Embedded and IoT</dt><dd><ul class="keping"><li>ESP32</li><li>Arduino</li><li>NVIDIA Jetson Orin Nano</li><li>MQTT</li><li>Firmware</li><li>Sensor calibration</li><li>Power electronics</li></ul></dd></div>
+      <div class="rv"><dt>Professional</dt><dd><ul class="keping"><li>Project management</li><li>Team leadership</li><li>Budgeting</li><li>Public speaking</li><li>Scientific writing</li></ul></dd></div>
+    </dl>
+  </section>
+
+  <section class="bagian kontak" id="contact">
+    <h2><span class="pmt" aria-hidden="true"></span>Contact</h2>
+    <p class="besar rv">Open to conversations about power system protection, disturbance analysis and AIoT research.</p>
+    <p class="kontak__surel rv"><a href="mailto:ghayriealghifary@upi.edu">ghayriealghifary@upi.edu</a></p>
+    <p class="aksi rv">
+      <a class="tombol tombol--utama" href="CV-Ghayrie-Habsy-Alghifary.pdf" download>Download CV</a>
+      <a class="tombol" href="https://www.linkedin.com/in/ghayriehabsy/" target="_blank" rel="noopener">LinkedIn profile</a>
+    </p>
+  </section>
+  </div>
+</main>
+
+<footer class="kaki">
+  <p>© 2026 Ghayrie Habsy Alghifary</p>
+  <p><a href="#top">Back to top</a></p>
+</footer>
+<script src="js/gerak.js"></script>
+</body>
+</html>
