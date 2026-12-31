@@ -13,9 +13,16 @@
 
   /* ---------- menu semua bagian ---------- */
   var laci = $('.menu');
-  $('.bar__menu').addEventListener('click', function () { laci.showModal(); });
+  var namaMenu = $$('.menu nav a'), fotoMenu = $$('.menu__gambar figure');
+  function nyalaMenu(a) { namaMenu.forEach(function (p, i) { p.classList.toggle('nyala', p === a); fotoMenu[i].classList.toggle('tampil', p === a); }); }
+  function menuKini() { nyalaMenu($('.menu nav a.kini') || namaMenu[0]); }
+  function sorotMenu(e) { var a = e.target.closest('a'); if (a) nyalaMenu(a); }
+  $('.bar__menu').addEventListener('click', function () { menuKini(); laci.showModal(); });
+  $('.menu nav').addEventListener('pointerover', sorotMenu);
+  $('.menu nav').addEventListener('focusin', sorotMenu);
+  $('.menu nav').addEventListener('pointerleave', menuKini);
   $('.menu__tutup').addEventListener('click', function () { laci.close(); });
-  laci.addEventListener('click', function (e) { if (e.target.tagName === 'A') laci.close(); });
+  laci.addEventListener('click', function (e) { if (e.target.closest('a')) laci.close(); });
 
   /* ---------- nama: huruf menyala satu per satu ---------- */
   var urut = 0;
@@ -37,7 +44,7 @@
   }
 
   /* ---------- pita: isi digandakan supaya putarannya mulus ---------- */
-  var pita = $('.pita__isi'); pita.innerHTML += pita.innerHTML;
+  $$('.pita__isi').forEach(function (p) { p.innerHTML = p.innerHTML.repeat(p.children.length < 9 ? 10 : 2); });
 
   /* ---------- tab ---------- */
   var tabUkur = $$('[role=tablist]').map(function (wadah) {
@@ -74,7 +81,8 @@
   var baris = $$('.catat li'), jenis = '', cari = $('#cari'), tblSaring = $$('.saring__jenis button');
   function saring() {
     var q = cari.value.trim().toLowerCase(), n = 0;
-    baris.forEach(function (b) { var ada = (!jenis || b.dataset.jenis === jenis) && b.textContent.toLowerCase().indexOf(q) >= 0; b.hidden = !ada; n += ada; });
+    baris.forEach(function (b) { var ada = (!jenis || b.dataset.jenis === jenis) && (b.textContent + ' ' + b.closest('.tahun').firstChild.textContent).toLowerCase().indexOf(q) >= 0; b.hidden = !ada; n += ada; });
+    $$('.tahun').forEach(function (t) { t.hidden = !t.querySelector('li:not([hidden])'); });
     $('#jumlah').textContent = n + ' of ' + baris.length; $('.kosong').hidden = n > 0;
     tblSaring.forEach(function (t) { t.setAttribute('aria-pressed', t.dataset.saring === jenis); });
   }
@@ -91,6 +99,10 @@
 
   /* ---------- kontak: topik menjadi judul email ---------- */
   $('#ajak').addEventListener('change', function (e) { $('#surel').href = 'mailto:ghayriealghifary@upi.edu?subject=' + encodeURIComponent(e.target.value); });
+
+  /* ---------- jam di Bandung ---------- */
+  function jam() { $('#jam').textContent = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Jakarta', hour: '2-digit', minute: '2-digit' }).format(new Date()); }
+  jam(); setInterval(jam, 15000);
 
   /* ---------- kalimat menyala kata demi kata ---------- */
   var kataMenyala = [];
@@ -138,6 +150,7 @@
   function lewat(el, dari, sampai) { var r = el.getBoundingClientRect(); return Math.max(0, Math.min(1, (innerHeight * dari - r.top) / (innerHeight * (dari - sampai)))); }
 
   var linimasa = $('.linimasa'), titikWaktu = $$('.linimasa > li');
+  var sisi = $$('.sisi a').map(function (a) { return { a: a, el: $(a.getAttribute('href')) }; });
 
   function gulir() {
     bar.classList.toggle('padat', scrollY > 24); antre = false;
@@ -156,6 +169,8 @@
     sorot.style.opacity = aktif ? 1 : 0; if (aktif) { sorot.style.width = aktif.offsetWidth + 'px'; sorot.style.transform = 'translateX(' + aktif.offsetLeft + 'px)'; }
     var lm = linimasa.getBoundingClientRect(), acuan = vh * 0.62; linimasa.style.setProperty('--n', Math.max(0, Math.min(1, (acuan - lm.top - 10) / (lm.height - 10))).toFixed(4));
     titikWaktu.forEach(function (li) { li.classList.toggle('masuk', li.getBoundingClientRect().top + 14 < acuan); });
+    var dibaca = sisi[0]; sisi.forEach(function (x) { if (x.el.getBoundingClientRect().top < vh * 0.4) dibaca = x; });
+    sisi.forEach(function (x) { x.a.classList.toggle('kini', x === dibaca); });
     if (!jeda) {
       var b = lebar.getBoundingClientRect();
       if (scrollY < vh * 1.2) {

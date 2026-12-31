@@ -93,9 +93,13 @@ Archivo, slightly expanded and heavy, for names and headings. IBM Plex Mono appe
 Five numbered sections: About, Experience, Projects, Recognition, Contact. The same names appear in the headings, the top bar, the menu and the floating bar at the bottom. Sections are 120px apart. Text blocks stay under 62 characters wide.
 
 - **Section header:** number, title, one sentence, one hairline. Always in that order, always on the same left edge.
-- **Grids:** two, three or four equal columns. Cards in one row share the same size. Nothing is tilted, stacked or overlapping.
-- **Experience:** a timeline whose line fills and whose breakers close as the reader scrolls.
-- **Recognition:** certificates in three tabs, then a searchable list with numbers to copy.
+- **Grids:** two, three or four equal columns. Cards in one row share the same size and sit straight. Nothing is stacked or overlapping.
+- **Experience:** the section title and an index of the three groups stay on the left; the index marks the group being read. On the right, a timeline whose line fills and whose breakers close as the reader scrolls. Below 1100px the index is dropped.
+- **Projects:** one full-width card per main project, photo and text swapping sides. No ornament behind the text.
+- **Recognition:** certificates in three tabs, each upright on its own mat, then a searchable list grouped by year, newest first, with numbers to copy.
+- **Contact:** a thin band of running topics, then two equal cards: one question with its email button, and one line per channel.
+
+- **Menu:** a full-screen single-line diagram. Section names hang on a busbar, each with its own breaker. The highlighted breaker closes and current runs along its feeder to a photo of that section. This is the main showpiece.
 
 ## Themes
 
