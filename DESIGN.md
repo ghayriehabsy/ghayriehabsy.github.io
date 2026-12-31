@@ -74,7 +74,7 @@ components:
 
 ## Overview
 
-The page is a power line. Current runs down the left edge, every section has a breaker, and a transmission corridor recedes behind the text. A visitor should understand within seconds that the owner works on power system protection.
+The page is a power line. Current runs along the bar at the top, every section has a breaker on that bar, and a transmission corridor recedes behind the text. A visitor should understand within seconds that the owner works on power system protection.
 
 ## Colors
 
@@ -90,7 +90,16 @@ Archivo, slightly expanded and heavy, for names and headings. IBM Plex Mono appe
 
 ## Layout
 
-Content sits to the right of the line. Sections are 120px apart. Text blocks stay under 62 characters wide.
+Five numbered sections: About, Experience, Projects, Recognition, Contact. The same names appear in the headings, the top bar, the menu and the floating bar at the bottom. Sections are 120px apart. Text blocks stay under 62 characters wide.
+
+- **Section header:** number, title, one sentence, one hairline. Always in that order, always on the same left edge.
+- **Grids:** two, three or four equal columns. Cards in one row share the same size. Nothing is tilted, stacked or overlapping.
+- **Experience:** a timeline whose line fills and whose breakers close as the reader scrolls.
+- **Recognition:** certificates in three tabs, then a searchable list with numbers to copy.
+
+## Themes
+
+Dark is the default. The button in the top bar switches to light: white page, pale cards, dark navy text, and a deeper blue (#1D4ED8) for the accent so it stays readable. The choice is remembered on the device. Never mix both surfaces on one page.
 
 ## Elevation & Depth
 
