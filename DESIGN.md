@@ -97,7 +97,7 @@ Five numbered sections: About, Experience, Projects, Recognition, Contact. The s
 - **Experience:** the section title and an index of the three groups stay on the left; the index marks the group being read. On the right, a timeline whose line fills and whose breakers close as the reader scrolls. Below 1100px the index is dropped.
 - **Projects:** one full-width card per main project, photo and text swapping sides. No ornament behind the text.
 - **Recognition:** certificates in three tabs, each upright on its own mat, then a searchable list grouped by year, newest first, with numbers to copy.
-- **Contact:** a thin band of running topics, then two equal cards: one question with its email button, and one line per channel.
+- **Contact:** a thin band of running topics, then one question card and one line per channel. Card and lines share the same two columns, and every line ends with an action at the right edge.
 
 - **Menu:** a full-screen single-line diagram. Section names hang on a busbar, each with its own breaker. The highlighted breaker closes and current runs along its feeder to a photo of that section. This is the main showpiece.
 

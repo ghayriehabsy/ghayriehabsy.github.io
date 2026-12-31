@@ -382,23 +382,30 @@ main{overflow-x:clip}
 /* kontak */
 .kontak{position:relative;z-index:1}
 .kontak .bagian{padding-bottom:110px}
-.kontak__isi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.ajak{display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:28px 30px 30px;border:1px solid var(--garis2);border-radius:var(--r);background:var(--lantai)}
-.ajak .aksi{margin:0}
-.ajak .tombol{flex:1;padding:15px 20px;text-align:center}
-.ajak fieldset{border:0;margin:0;padding:0;min-width:0}
-.ajak legend{padding:0;font-size:24px;font-weight:700;letter-spacing:-.015em}
-.ajak__pilih{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+/* pertanyaan dan semua baris memakai dua kolom yang sama, jadi semua isi mulai dari garis yang sama */
+.ajak,.kontak__data div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:48px}
+.ajak{row-gap:22px;padding:32px 30px;border:1px solid var(--garis2);border-radius:var(--r);background:var(--lantai)}
+.ajak fieldset{display:contents}
+.ajak legend{grid-column:1;grid-row:1/3;float:left;padding:0;max-width:13em;text-wrap:balance;font-size:26px;line-height:1.25;font-weight:700;letter-spacing:-.02em}
+.ajak__pilih{grid-column:2;display:flex;flex-wrap:wrap;gap:10px}
+.ajak .aksi{grid-column:2;margin:0}
 .ajak__pilih label{position:relative;cursor:pointer}
 .ajak__pilih input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
-.ajak__pilih span{display:flex;align-items:center;height:100%;padding:20px 18px;background:var(--latar);border:1px solid var(--garis2);border-radius:10px;font-weight:600;font-size:16px;line-height:1.4}
+.ajak__pilih span{display:block;padding:10px 17px;background:var(--latar);border:1px solid var(--garis2);border-radius:10px;font-weight:600;font-size:16px;line-height:1.4}
 .ajak__pilih label:hover span{border-color:var(--sinyal)}
 .ajak__pilih :checked+span{background:color-mix(in srgb,var(--aksi) 20%,var(--latar));border-color:var(--sinyal);box-shadow:inset 0 0 0 1px var(--sinyal)}
 .ajak__pilih :focus-visible+span{outline:2px solid var(--sinyal);outline-offset:3px}
-.kontak__data{display:flex;flex-direction:column;margin:0;padding:6px 30px;border:1px solid var(--garis2);border-radius:var(--r);background:var(--lantai)}
-.kontak__data div{flex:1;align-items:center;padding:16px 0}
-.kontak__data div:last-child{border-bottom:0}
-.kontak__data dd{font-size:19px;line-height:1.35;font-weight:600;letter-spacing:-.01em;overflow-wrap:anywhere}
+.kontak__data{margin:28px 0 0}
+.kontak__data div{align-items:center;padding:19px 31px;border-bottom:1px solid var(--garis2);transition:background .2s}
+.kontak__data div:hover{background:var(--panel)}
+.kontak__data dt{color:var(--redup)}
+.kontak__data dd,.kontak__data a{display:flex;align-items:center;justify-content:space-between;gap:20px;min-width:0;font-size:20px;line-height:1.35;font-weight:500;letter-spacing:-.01em;text-decoration:none;overflow-wrap:anywhere}
+.kontak__data dd>a:only-child{flex:1}
+.kontak__data svg{flex:none;color:var(--sinyal);transition:transform .25s var(--halus)}
+.kontak__data a:hover svg{transform:translate(3px,-3px)}
+.kontak__data a[download]:hover svg{transform:translateY(3px)}
+.kontak__data span{white-space:nowrap;font-size:16px;font-weight:400;letter-spacing:0;color:var(--redup)}
+.kontak__data .salin{margin-right:-10px;font-size:16px}
 .kaki{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;margin-top:40px;font-size:15px;color:var(--redup)}
 
 /* gerak dijeda */
@@ -434,17 +441,19 @@ main{overflow-x:clip}
   .panggung::after{content:"";position:absolute;z-index:3;inset:46% 0 0;background:linear-gradient(transparent,var(--latar) 66%)}
   .panggung__isi{justify-content:space-between;padding:calc(var(--bar) + 14px) var(--kanan) 12px var(--x)}
   .panggung__teks{z-index:4;margin:0}
-  .tiga,.dua-kolom,.alat2,.kontak__isi,.utama,.utama:nth-child(even){grid-template-columns:minmax(0,1fr)}
+  .tiga,.dua-kolom,.alat2,.ajak,.kontak__data div,.utama,.utama:nth-child(even){grid-template-columns:minmax(0,1fr)}
   .utama:nth-child(even) .utama__visual{order:0}
+  .ajak>*,.ajak legend,.ajak__pilih,.ajak .aksi{grid-column:1;grid-row:auto}
 }
 @media (max-width:640px){
   :root{--kiri:18px;--kanan:18px;--x:18px;--bar:64px}
   body{font-size:16px}
   .bar__cv,.bar__kini small{display:none}
   .bar{gap:8px}
-  .kontak__data{padding:4px 18px}
-  .kontak__data dd{font-size:17px}
-  .ajak__pilih span{padding:14px;font-size:15px}
+  .kontak__data div{padding:14px 19px;row-gap:2px}
+  .kontak__data dt{font-size:15px}
+  .kontak__data dd,.kontak__data a{font-size:17px}
+  .kontak__data span{font-size:15px}
   .pita--besar{margin-top:84px;padding:14px 0}
   .pita--besar span{font-size:18px}
   .pita--besar span::after{margin:0 24px}
