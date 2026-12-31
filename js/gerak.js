@@ -17,7 +17,10 @@
   function nyalaMenu(a) { namaMenu.forEach(function (p, i) { p.classList.toggle('nyala', p === a); fotoMenu[i].classList.toggle('tampil', p === a); }); }
   function menuKini() { nyalaMenu($('.menu nav a.kini') || namaMenu[0]); }
   function sorotMenu(e) { var a = e.target.closest('a'); if (a) nyalaMenu(a); }
-  $('.bar__menu').addEventListener('click', function () { menuKini(); laci.showModal(); });
+  /* foto menu diunduh begitu tombolnya didekati atau ditekan, supaya sudah siap saat nama bagian disorot */
+  function siapkanMenu() { $$('.menu__gambar img').forEach(function (g) { g.loading = 'eager'; }); }
+  ['pointerenter', 'focus'].forEach(function (n) { $('.bar__menu').addEventListener(n, siapkanMenu, { once: true }); });
+  $('.bar__menu').addEventListener('click', function () { siapkanMenu(); menuKini(); laci.showModal(); });
   $('.menu nav').addEventListener('pointerover', sorotMenu);
   $('.menu nav').addEventListener('focusin', sorotMenu);
   $('.menu nav').addEventListener('pointerleave', menuKini);
